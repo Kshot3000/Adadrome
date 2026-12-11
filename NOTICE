@@ -1,0 +1,11 @@
+Adadrome
+Copyright 2026 Kyle Cox (Kshot3000)
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+No third-party code is vendored in this repository. The design is inspired
+by ve(3,3) exchanges such as Aerodrome Finance and concentrated-liquidity
+concepts popularized by Uniswap v3, but the code here is an original demo
+front-end with simulated data. The Inter font is loaded from Google Fonts
+at runtime and is not included in this repository. Cardano and token names
+belong to their respective owners.
